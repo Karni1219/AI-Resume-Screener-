@@ -1,0 +1,11 @@
+Karni Singh
+B.Tech Computer Science AI and ML student
+
+Skills: Python, SQL, SQLite, Machine Learning, Flask, REST APIs, Cisco Packet Tracer,
+Computer Networks, Cybersecurity, Communication, Teamwork, Problem Solving
+
+Projects:
+Built a Python backend network monitoring system using Flask and SQLite.
+Designed SQL queries for traffic analysis.
+Built an AI chatbot with a team using Python.
+Worked on network security including firewalls and IDS.

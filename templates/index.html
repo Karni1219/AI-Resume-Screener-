@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resume Screener</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>🎯 AI Resume Screener</h1>
+    <p class="subtitle">Upload your resume and paste a job description — get an instant
+      match score, plus which skills you have and which ones you're missing.</p>
+
+    {% if error %}
+      <div class="error-box">{{ error }}</div>
+    {% endif %}
+
+    <form action="/analyze" method="post" enctype="multipart/form-data" class="form-card">
+      <label for="resume">Resume (PDF)</label>
+      <input type="file" id="resume" name="resume" accept=".pdf" required />
+
+      <label for="job_description">Job Description</label>
+      <textarea id="job_description" name="job_description" rows="10"
+        placeholder="Paste the full job description here..." required></textarea>
+
+      <button type="submit">Analyze Match</button>
+    </form>
+
+    <p class="hint">Tip: works best with a text-based PDF (not a scanned image).</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Result — AI Resume Screener</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>🎯 Match Result</h1>
+
+    <div class="score-card">
+      <div class="score-circle">{{ result.score }}%</div>
+      <p class="verdict">{{ result.verdict }}</p>
+    </div>
+
+    <div class="skills-section">
+      <h2>✅ Matched Skills ({{ result.matched_skills|length }})</h2>
+      {% if result.matched_skills %}
+        <div class="chip-row">
+          {% for skill in result.matched_skills %}
+            <span class="chip chip-matched">{{ skill }}</span>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="empty">No overlapping skills detected.</p>
+      {% endif %}
+    </div>
+
+    <div class="skills-section">
+      <h2>⚠️ Missing Skills ({{ result.missing_skills|length }})</h2>
+      <p class="section-note">Mentioned in the job description but not found in your resume.</p>
+      {% if result.missing_skills %}
+        <div class="chip-row">
+          {% for skill in result.missing_skills %}
+            <span class="chip chip-missing">{{ skill }}</span>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="empty">Nothing missing — nice!</p>
+      {% endif %}
+    </div>
+
+    <div class="skills-section">
+      <h2>➕ Extra Skills You Have ({{ result.extra_skills|length }})</h2>
+      <p class="section-note">On your resume, not explicitly asked for in this job description.</p>
+      {% if result.extra_skills %}
+        <div class="chip-row">
+          {% for skill in result.extra_skills %}
+            <span class="chip chip-extra">{{ skill }}</span>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="empty">—</p>
+      {% endif %}
+    </div>
+
+    <a class="back-link" href="/">⬅ Try another resume / job description</a>
+  </div>
+</body>
+</html>

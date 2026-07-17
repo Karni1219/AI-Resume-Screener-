@@ -1,0 +1,21 @@
+Job Title: Junior Python Developer / Data Analyst Intern
+
+We are looking for a motivated fresher with strong fundamentals in Python,
+SQL, and Machine Learning to join our data team.
+
+Requirements:
+- Proficiency in Python and SQL
+- Experience with Flask or Django for backend development
+- Familiarity with pandas, numpy, and scikit-learn for data analysis
+- Understanding of machine learning concepts and model building
+- Knowledge of REST APIs
+- Experience with Git and GitHub for version control
+- Good communication and problem solving skills
+- Bonus: experience with data visualization tools like matplotlib, Power BI, or Tableau
+- Bonus: exposure to cybersecurity or network security concepts
+
+Responsibilities:
+- Build and maintain backend services using Python and Flask
+- Write efficient SQL queries for data extraction and analysis
+- Assist in building and evaluating machine learning models
+- Collaborate with the team using Git-based workflows
